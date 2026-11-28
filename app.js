@@ -144,13 +144,15 @@
 
     // 논문: 제목 / 저자 / 상태 · 학회 / 태그
     publications(it, { data }) {
-      const me = String(data.profile.name || '').trim().toLowerCase();
+      // 본인 이름은 굵게. 표기가 조금 달라도(Taei Kim / Tae-I Kim) 같은 사람으로 본다.
+      const plain = (name) => String(name || '').replace(/^\*/, '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+      const me = plain(data.profile.name);
       const names = (Array.isArray(it.authors) ? it.authors : String(it.authors || '').split(','))
         .map((a) => String(a).trim()).filter(Boolean);
       const authors = [];
       names.forEach((name, i) => {
         if (i) authors.push(h('span', 'sep', ', '));
-        const mine = me && name.replace(/^\*/, '').trim().toLowerCase() === me;
+        const mine = me && plain(name) === me;
         authors.push(h('span', mine ? 'me' : '', name));
       });
 

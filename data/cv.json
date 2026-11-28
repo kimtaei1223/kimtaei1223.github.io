@@ -14,10 +14,11 @@
     ],
     "bio": "I am a bachelor student at Kyungpook National University, School of Computer Science and Engineering, conducting research at the Vision & Intelligent Systems Lab. My primary interests lie in computer vision and AI, with hands-on experience in autonomous driving systems and deep learning frameworks.",
     "interests": [
-      "Computer Vision",
-      "Artificial Intelligence",
-      "Machine Learning",
-      "Autonomous Driving"
+      "Zero shot learning",
+      "Physical AI",
+      "Lidar",
+      "Reinforcement learning",
+      "Pose Estimation"
     ],
     "image": "assets/hero.jpg",
     "imageAlt": "Taei Kim with colleagues during the Indonesia International Internship",
@@ -66,46 +67,6 @@
       ]
     },
     {
-      "id": "internship",
-      "title": "Internship Experience",
-      "nav": "Internship",
-      "layout": "timeline",
-      "logos": true,
-      "items": [
-        {
-          "date": "Jul. 2026 – Present",
-          "title": "Kyungpook National University",
-          "role": "Research Student",
-          "description": "Vision & Intelligent Systems Lab",
-          "location": "Daegu, Korea",
-          "logo": "assets/logos/kyungpook-national-university-mx0fx1090.png"
-        }
-      ]
-    },
-    {
-      "id": "publications",
-      "title": "Publications",
-      "layout": "publications",
-      "items": [
-        {
-          "title": "Multi-Stage Super-Resolution Feature Fusion for Human Pose Estimation from Synthetic Low-Resolution Thermal Images",
-          "authors": [
-            "Taei Kim",
-            "Seung-Yong Kim",
-            "*Jong-Taek Lee"
-          ],
-          "status": "To be presented",
-          "venue": "IEIE The Institute of Electronics and Information Engineers Sep. 2026",
-          "tags": [
-            "Super-Resolution",
-            "Human Pose Estimation",
-            "Thermal Imaging",
-            "Deep Learning"
-          ]
-        }
-      ]
-    },
-    {
       "id": "skills",
       "title": "Skills & Techniques",
       "nav": "Skills",
@@ -134,27 +95,68 @@
       ]
     },
     {
-      "id": "awards",
-      "title": "Awards",
-      "layout": "list",
+      "id": "publications",
+      "title": "Publications (Domestic)",
+      "layout": "publications",
       "items": [
         {
-          "date": "Jul. 2025",
-          "title": "1st Prize — Hanbat Mobility Autonomous Driving Camp",
-          "detail": "Hanbat National University, Korea"
+          "title": "TBD",
+          "authors": [
+            "Tae-I Kim"
+          ],
+          "venue": "KICS 2027 (2026)"
+        },
+        {
+          "title": "Query-Type-Dependent Performance and Token Usage of RAG and LLM Wikis on Matter Technical Documents",
+          "authors": [
+            "Tae-I Kim",
+            "Jongwon Park",
+            "Dongsu Lee",
+            "Chaehee Jeong",
+            "Jaeduck Oh",
+            "*Dongkyun Kim"
+          ],
+          "venue": "KSC2026 (2026)"
+        },
+        {
+          "title": "Baseline-Preserving Super-Resolution Feature Fusion for Human Pose Estimation from Multi-Scale Low-Resolution Thermal Images",
+          "authors": [
+            "Taei Kim",
+            "Seung-Yong Kim",
+            "*Jong-Taek Lee"
+          ],
+          "venue": "IEIE (The Institute of Electronics and Information Engineers) (2026)",
+          "tags": [
+            "Super-Resolution",
+            "Human Pose Estimation",
+            "Thermal Imaging",
+            "Deep Learning"
+          ]
         }
-      ]
+      ],
+      "nav": "Publications"
     },
     {
-      "id": "projects",
-      "title": "Projects & Activities",
-      "nav": "Projects",
+      "id": "internship",
+      "title": "Research Experiences & Internships",
+      "nav": "Experience",
       "layout": "timeline",
+      "logos": true,
       "items": [
         {
+          "date": "Jul. 2026 – Present",
+          "title": "Kyungpook National University",
+          "role": "Research Student",
+          "description": "Vision & Intelligent Systems Lab",
+          "location": "Daegu, Korea",
+          "logo": "assets/logos/kyungpook-national-university-mx0fx1090.png"
+        },
+        {
           "date": "Feb. 2026",
-          "title": "Indonesia International Internship",
-          "description": "TransTrack & Telkom University, Hanbat National University, SW University Project Group. Role: Project Manager & Computer Vision.",
+          "title": "TransTrack & Telkom University",
+          "role": "Intern",
+          "description": "Project Manager & Computer Vision",
+          "location": "Indonesia",
           "tags": [
             "Computer Vision",
             "Project Management"
@@ -171,6 +173,98 @@
               "h": 1165
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "conferences",
+      "title": "Conferences",
+      "layout": "publications",
+      "items": [
+        {
+          "title": "The 36th Conference on Artificial Intelligence and Signal Processing (AISP 2026)",
+          "authors": [
+            "Taei Kim",
+            "Seung-Yong Kim",
+            "*Jong-Taek Lee"
+          ],
+          "status": "Poster",
+          "venue": "IEIE (The Institute of Electronics and Information Engineers), Seoul, Korea · Sep. 2026"
+        }
+      ]
+    },
+    {
+      "id": "awards",
+      "title": "Scholarships & Awards",
+      "layout": "list",
+      "items": [
+        {
+          "date": "Oct. 2026",
+          "title": "2026 KNU Research Skill-Up Award",
+          "detail": "250,000 KRW — Kyungpook National University Library, Korea"
+        },
+        {
+          "date": "Sep. 2026 – Dec. 2026",
+          "title": "Undergraduate Researcher Stipend",
+          "detail": "1,050,000 KRW — Kyungpook National University VIS LAB, Korea"
+        },
+        {
+          "date": "Sep. 2026 – Dec. 2026",
+          "title": "Undergraduate Researcher Scholarship",
+          "detail": "1,000,000 KRW — Kyungpook National University, Korea\nOne of 5 allocated scholarships in 1079 students"
+        },
+        {
+          "date": "Aug. 2026",
+          "title": "Physical-AI Autonomous Driving Camp Excellence Award",
+          "detail": "1,000,000 KRW — Kyungpook National University & Chonnam National University Software Education Institute, Korea"
+        },
+        {
+          "date": "Aug. 2026",
+          "title": "2026-First Semester Academic Excellence Scholarship",
+          "detail": "407,000 KRW — Kyungpook National University, Korea"
+        },
+        {
+          "date": "Jul. 2025",
+          "title": "Hanbat Mobility Autonomous Camp, University President's Award",
+          "detail": "360,000 KRW — Hanbat National University, Korea"
+        },
+        {
+          "date": "Aug. 2025",
+          "title": "2025-Second Semester Academic Excellence Scholarship",
+          "detail": "698,820 KRW — Hanbat National University, Korea"
+        },
+        {
+          "date": "Feb. 2025",
+          "title": "Linear Algebra TA Scholarship (Freshman)",
+          "detail": "1,000,000 KRW — Hanbat National University, Korea"
+        },
+        {
+          "date": "Jan. 2025",
+          "title": "2025-First Semester Academic Excellence Scholarship",
+          "detail": "1,164,700 KRW — Hanbat National University, SW University Project Group, Korea"
+        },
+        {
+          "date": "Jul. 2024",
+          "title": "2024-Second Semester Academic Excellence Scholarship",
+          "detail": "1,164,700 KRW — Hanbat National University, Korea"
+        }
+      ],
+      "nav": "Awards"
+    },
+    {
+      "id": "projects",
+      "title": "Projects",
+      "layout": "timeline",
+      "items": [
+        {
+          "date": "Sep. 2026 – Oct. 2026",
+          "title": "2026 KNU Research Skill-Up",
+          "description": "Kyungpook National University Library, Korea"
+        },
+        {
+          "date": "Sep. 2026",
+          "title": "Physical-AI Autonomous Driving Camp",
+          "description": "Kyungpook National University & Chonnam National University Software Education Institute, Korea"
         },
         {
           "date": "Aug. 2025",
@@ -182,28 +276,11 @@
         },
         {
           "date": "Jul. 2025",
-          "title": "Hanbat Mobility Autonomous Driving Camp",
-          "description": "Autonomous driving project camp at Hanbat National University, SW University Project Group. Awarded 1st Prize.",
+          "title": "Hanbat Mobility Autonomous Camp",
+          "description": "Autonomous driving project camp at Hanbat National University, SW University Project Group. Awarded the University President's Award.",
           "tags": [
             "Autonomous Driving",
             "Computer Vision"
-          ]
-        },
-        {
-          "date": "Oct. 2024 – Feb. 2025",
-          "title": "(ASG) AI Study Group",
-          "description": "Collaborative study group with GIST Graduate Students and Hanbat National University undergraduate students. Non-official research circle focused on advanced AI topics.",
-          "tags": [
-            "AI",
-            "Machine Learning"
-          ]
-        },
-        {
-          "date": "Sep. 2024 – Dec. 2024",
-          "title": "Linear Algebra TA",
-          "description": "Teaching Assistant for Linear Algebra at Hanbat National University.",
-          "tags": [
-            "Teaching"
           ]
         },
         {
@@ -215,39 +292,20 @@
           ]
         },
         {
+          "date": "Sep. 2024 – Dec. 2024",
+          "title": "Linear Algebra TA",
+          "description": "Teaching Assistant for Linear Algebra at Hanbat National University.",
+          "tags": [
+            "Teaching"
+          ]
+        },
+        {
           "date": "Apr. 2024",
           "title": "Gen AI Korea 2024",
           "description": "Generative AI program hosted by the Ministry of Science and ICT, Korea.",
           "tags": [
             "Generative AI"
           ]
-        }
-      ]
-    },
-    {
-      "id": "scholarships",
-      "title": "Scholarships",
-      "layout": "list",
-      "items": [
-        {
-          "date": "Feb. 2025",
-          "title": "Linear TA Scholarship (Freshman)",
-          "detail": "1,000,000 KRW — Hanbat National University, Korea"
-        },
-        {
-          "date": "Feb. 2025",
-          "title": "Comparative Activities Mileage Scholarship",
-          "detail": "Hanbat National University, Korea"
-        },
-        {
-          "date": "Jan. 2025",
-          "title": "2024 Second Semester Major Excellence Scholarship",
-          "detail": "Half of tuition — Hanbat National University, SW University Project Group, Korea"
-        },
-        {
-          "date": "Jul. 2024",
-          "title": "2024 First Semester Major Excellence Scholarship",
-          "detail": "Half of tuition — Hanbat National University, SW University Project Group, Korea"
         }
       ]
     },
@@ -262,7 +320,47 @@
         },
         {
           "label": "English",
-          "value": "Proficient — ETS TOEIC 880 (valid until Oct. 2027)"
+          "value": "Proficient — ETS TOEIC 880 (valid until Oct. 26, 2027)"
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "title": "Academic & Industry Events",
+      "nav": "Events",
+      "layout": "pairs",
+      "items": [
+        {
+          "label": "May 2024",
+          "value": "AWS SUMMIT SEOUL"
+        },
+        {
+          "label": "Oct. 2024",
+          "value": "GIST AI OPENLAB"
+        },
+        {
+          "label": "Mar. 2025",
+          "value": "GIST Machine Engineering OPENLAB"
+        },
+        {
+          "label": "Apr. 2025",
+          "value": "DGIST CS OPENLAB"
+        },
+        {
+          "label": "Jun. 2025",
+          "value": "GIST EECS OPENLAB"
+        },
+        {
+          "label": "Mar. 2026",
+          "value": "UNIST CS OPENLAB"
+        },
+        {
+          "label": "May 2026",
+          "value": "AI EXPO 2026"
+        },
+        {
+          "label": "Jul. 2026",
+          "value": "The 9th Defense Science and Technology Fair"
         }
       ]
     }
