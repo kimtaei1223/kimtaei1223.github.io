@@ -1,0 +1,168 @@
+/* 편집 모드에서만 불러오는 스타일. 방문자 화면에는 영향이 없다. */
+
+.ed-btn, .ed-add, .ed-dialog { font-family: var(--sans); }
+
+/* ---------- 항목마다 붙는 버튼 ---------- */
+
+/* 줄 전체를 덮는 사진 링크보다 위에 있어야 버튼이 눌린다. */
+.ed-ctl {
+  position: relative; z-index: 2;
+  display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 4px; grid-column: 1 / -1;
+}
+.row > .ed-ctl, .kv > .ed-ctl { margin-bottom: .5rem; }
+
+.ed-btn {
+  font-size: 11px; font-weight: 500; line-height: 1; font-style: normal; letter-spacing: 0; text-transform: none;
+  padding: 5px 7px; border-radius: 3px; cursor: pointer; white-space: nowrap;
+  color: inherit; background: transparent;
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  opacity: .75; transition: opacity .12s, background .12s;
+}
+.ed-btn:hover:not(:disabled) { opacity: 1; background: color-mix(in srgb, currentColor 10%, transparent); }
+.ed-btn:disabled { opacity: .25; cursor: default; }
+.ed-btn[data-ed="del"]:hover, .ed-btn.danger:hover:not(:disabled) { color: #e5484d; border-color: currentColor; }
+.ed-btn:focus-visible, .ed-add:focus-visible { outline: 2px solid #3b82f6; outline-offset: 1px; }
+
+.ed-add {
+  display: block; width: 100%; padding: 10px; border-radius: 3px; cursor: pointer;
+  font-size: 12px; font-weight: 500; line-height: 1.2; text-align: center;
+  color: inherit; background: transparent;
+  border: 1px dashed color-mix(in srgb, currentColor 35%, transparent);
+  opacity: .75; transition: opacity .12s, background .12s;
+}
+.ed-add:hover { opacity: 1; background: color-mix(in srgb, currentColor 7%, transparent); }
+
+.sec .rows + .ed-add, .sec .kv-grid + .ed-add { margin-top: 1.5rem; }
+.sec .ed-add + .rows { margin-top: .5rem; }
+.ed-add-wrap { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+
+.is-editing .sec-head { flex-wrap: wrap; row-gap: .5rem; align-items: center; }
+.is-editing .sec-rule { min-width: 2rem; }
+.is-editing .hero-in > .ctl-slot { margin-bottom: 1.5rem; }
+.is-editing .hero-in > .ctl-slot .ed-ctl { justify-content: flex-start; }
+
+/* 로고 칸: 누르면 로고를 넣거나 바꾼다. 줄 전체를 덮는 버튼보다 위에 있어야 눌린다. */
+.is-editing button.logo {
+  position: relative; z-index: 2; cursor: pointer;
+  appearance: none; -webkit-appearance: none; color: inherit;
+  font: 500 10px/1.2 var(--sans); letter-spacing: 0; text-transform: none;
+}
+.is-editing button.logo.empty {
+  justify-content: center; opacity: .75;
+  border: 1px dashed color-mix(in srgb, currentColor 40%, transparent);
+}
+.is-editing button.logo:hover { opacity: 1; outline: 2px solid #3b82f6; outline-offset: 2px; }
+.is-editing button.logo:focus-visible { outline: 2px solid #3b82f6; outline-offset: 2px; }
+
+/* 편집 중에는 붙인 사진이 늘 펼쳐져 보인다. (미리보기에서는 방문자와 똑같이 움직인다.) */
+.is-editing:not(.ed-preview) .shots-wrap { grid-template-rows: 1fr; transition: none; }
+.is-editing:not(.ed-preview) .shots-clip { visibility: visible; transition: none; }
+.is-editing:not(.ed-preview) .more svg { transform: rotate(180deg); }
+/* 파일을 못 찾은 사진은 방문자에게는 숨기고, 편집 중에는 경로를 보여 준다. */
+.is-editing:not(.ed-preview) .shot.broken { display: block; }
+.shot-missing {
+  display: flex; align-items: center; justify-content: center; height: var(--shot-h); width: 14rem; padding: 1rem;
+  border: 1px dashed #e5484d; color: #e5484d; font: 11px/1.4 var(--mono); overflow-wrap: anywhere; text-align: center;
+}
+.is-editing .contact-item { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; }
+.is-editing .contact-list + .ed-add { color: #fff; }
+.is-editing .foot { padding-bottom: 6.5rem; }
+.is-editing.ed-preview .foot { padding-bottom: 5rem; }
+
+/* 지금 가리키는 항목이 어디까지인지 보이게 한다. */
+.is-editing:not(.ed-preview) .row[data-path]:hover,
+.is-editing:not(.ed-preview) .kv[data-path]:hover,
+.is-editing:not(.ed-preview) .contact-item[data-path]:hover {
+  outline: 1px dashed color-mix(in srgb, currentColor 30%, transparent);
+  outline-offset: 6px;
+}
+
+/* ---------- 아래쪽 도구 막대 ---------- */
+
+.ed-bar {
+  position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 50;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px;
+  width: max-content; max-width: calc(100vw - 24px); padding: 8px 10px;
+  font-family: var(--sans); font-size: 12px; line-height: 1.3;
+  background: #0a0a0a; color: #fff;
+  border: 1px solid rgb(255 255 255 / .2); border-radius: 8px;
+  box-shadow: 0 8px 30px rgb(0 0 0 / .35);
+}
+.ed-status { padding: 0 6px; color: rgb(255 255 255 / .7); }
+.ed-status.bad { color: #ff9a9a; }
+.ed-bar .ed-btn { font-size: 12px; padding: 7px 10px; opacity: 1; }
+.ed-bar .ed-btn:disabled { opacity: .3; }
+.ed-bar .ed-btn.primary { background: #fff; color: #0a0a0a; border-color: #fff; }
+.ed-bar .ed-btn.primary:hover { background: rgb(255 255 255 / .85); }
+.ed-preview .ed-bar > :not([data-ed="preview"]):not(.ed-status) { display: none; }
+
+/* ---------- 입력 창 ---------- */
+
+.ed-dialog {
+  width: min(520px, calc(100vw - 32px)); max-height: calc(100vh - 48px); padding: 0; overflow: hidden;
+  background: #fff; color: #0a0a0a;
+  border: 1px solid rgb(10 10 10 / .15); border-radius: 8px;
+  box-shadow: 0 20px 60px rgb(0 0 0 / .35);
+}
+.ed-dialog[open] { display: flex; flex-direction: column; }
+.ed-dialog::backdrop { background: rgb(0 0 0 / .55); }
+.ed-dialog form { display: flex; flex-direction: column; min-height: 0; }
+.ed-dialog h3 { margin: 0; padding: 18px 20px 8px; font-size: 15px; font-weight: 600; }
+.ed-msg { margin: 0; padding: 20px 20px 4px; font-size: 14px; line-height: 1.6; }
+.ed-fields { display: grid; gap: 12px; padding: 8px 20px; overflow-y: auto; min-height: 0; }
+.ed-field label { display: block; margin-bottom: 5px; font-size: 12px; font-weight: 500; color: rgb(10 10 10 / .7); }
+.ed-dialog input[type="text"], .ed-dialog input[type="password"], .ed-dialog textarea, .ed-dialog select {
+  display: block; width: 100%; padding: 8px 10px;
+  font: 400 14px/1.45 var(--sans); color: #0a0a0a; background: #fff;
+  border: 1px solid rgb(10 10 10 / .22); border-radius: 4px;
+}
+.ed-dialog textarea { resize: vertical; }
+.ed-dialog input[type="text"]:focus-visible, .ed-dialog input[type="password"]:focus-visible,
+.ed-dialog textarea:focus-visible, .ed-dialog select:focus-visible {
+  outline: 2px solid #3b82f6; outline-offset: 0; border-color: transparent;
+}
+
+.ed-field .ed-check { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 13px; color: #0a0a0a; cursor: pointer; }
+.ed-check input { width: 16px; height: 16px; margin: 0; }
+
+/* 항목 사진 · 로고 창 */
+.ed-photo img.contain { object-fit: contain; padding: 4px; background: #fff; border: 1px solid rgb(10 10 10 / .12); }
+.ed-photos { display: grid; gap: 10px; }
+.ed-photo { display: grid; grid-template-columns: 72px minmax(0, 1fr) auto; gap: 10px; align-items: center; }
+.ed-photo img { display: block; width: 72px; height: 54px; object-fit: cover; border-radius: 3px; background: rgb(10 10 10 / .08); }
+/* 로고는 가로로 길어서 미리보기 칸도 넓다 */
+.ed-photo.wide { grid-template-columns: 170px minmax(0, 1fr) auto; }
+.ed-photo.wide img { width: 170px; height: 54px; }
+.ed-photo-btns { display: flex; gap: 4px; }
+.ed-photo-tools { display: grid; gap: 8px; padding-top: 12px; border-top: 1px solid rgb(10 10 10 / .1); }
+.ed-photo-tools > .ed-btn { padding: 11px 14px; }
+/* 이미 넣은 로고에서 고르기 */
+.ed-reuse { display: grid; gap: 6px; margin-top: 4px; }
+.ed-reuse-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.ed-reuse-list button {
+  width: 150px; height: 48px; padding: 5px; cursor: pointer;
+  background: #fff; border: 1px solid rgb(10 10 10 / .2); border-radius: 4px;
+}
+.ed-reuse-list button:hover, .ed-reuse-list button:focus-visible { border-color: #3b82f6; outline: 1px solid #3b82f6; }
+.ed-reuse-list img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.ed-hint { margin: 0; font-size: 12px; line-height: 1.5; color: rgb(10 10 10 / .55); }
+.ed-hint:empty { display: none; }
+.ed-hint.bad { color: #c62828; }
+
+/* 로그인(열쇠) 창 */
+.ed-steps { margin: 0; padding-left: 1.3em; display: grid; gap: 8px; font-size: 13px; line-height: 1.55; }
+.ed-steps b { font-weight: 600; }
+a.ed-btn { display: inline-block; text-decoration: none; }
+.ed-actions { display: flex; justify-content: flex-end; gap: 8px; padding: 14px 20px 18px; }
+.ed-dialog .ed-btn { font-size: 13px; padding: 8px 14px; opacity: 1; }
+.ed-dialog .ed-btn:disabled { opacity: .3; }
+.ed-dialog .ed-btn.primary { background: #0a0a0a; color: #fff; border-color: #0a0a0a; }
+.ed-dialog .ed-btn.primary:hover { background: #333; }
+
+@media (max-width: 600px) {
+  .ed-dialog input[type="text"], .ed-dialog textarea, .ed-dialog select { font-size: 16px; }
+  .ed-photo { grid-template-columns: 56px minmax(0, 1fr); }
+  .ed-photo img { width: 56px; height: 42px; }
+  .ed-photo-btns { grid-column: 1 / -1; justify-content: flex-end; }
+  .ed-bar { bottom: 8px; }
+}

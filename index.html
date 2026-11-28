@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 이 사이트의 파일과 아래에 적힌 곳 말고는 아무것도 불러오거나 실행하지 못하게 한다. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <!-- 편집 화면(?edit)이 저장할 GitHub 저장소. 이 세 줄을 지우면 내 컴퓨터에서 고치는 방식으로 돌아간다. -->
+  <meta name="cv-repo" content="kimtaei1223/kimtaei1223.github.io">
+  <meta name="cv-branch" content="main">
+  <meta name="cv-site" content="https://kimtaei1223.github.io/">
+  <title>Taei Kim CV</title>
+  <meta name="description" content="Taei Kim — Curriculum Vitae. Bachelor student at Kyungpook National University, School of Computer Science and Engineering. Computer vision and AI.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Taei Kim — Curriculum Vitae">
+  <meta property="og:description" content="Bachelor student at Kyungpook National University, School of Computer Science and Engineering. Computer vision and AI.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='13' fill='%23fff' text-anchor='middle'%3ETK%3C/text%3E%3C/svg%3E">
+
+  <!-- 글꼴만 외부(Google Fonts)에서 받는다. 못 받으면 기기 기본 글꼴로 보인다. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap nav-in">
+      <span class="nav-mark" id="nav-mark"></span>
+      <div class="nav-links" id="nav-links"></div>
+    </div>
+  </nav>
+
+  <header class="hero" id="hero"></header>
+  <main id="sections"></main>
+  <footer class="foot" id="foot"></footer>
+
+  <noscript><p class="load-error">This page needs JavaScript to show the CV.</p></noscript>
+  <script src="app.js"></script>
+</body>
+</html>

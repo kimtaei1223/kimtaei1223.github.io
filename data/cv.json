@@ -1,0 +1,270 @@
+{
+  "meta": {
+    "title": "Taei Kim CV",
+    "initials": "TK",
+    "footer": "Taei Kim · Kyungpook National University",
+    "updated": "Nov. 2026"
+  },
+  "profile": {
+    "label": "Curriculum Vitae",
+    "name": "Taei Kim",
+    "lines": [
+      "Bachelor Student · School of Computer Science and Engineering",
+      "Kyungpook National University, Daegu, Korea"
+    ],
+    "bio": "I am a bachelor student at Kyungpook National University, School of Computer Science and Engineering, conducting research at the Vision & Intelligent Systems Lab. My primary interests lie in computer vision and AI, with hands-on experience in autonomous driving systems and deep learning frameworks.",
+    "interests": [
+      "Computer Vision",
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Autonomous Driving"
+    ],
+    "image": "assets/hero.jpg",
+    "imageAlt": "Taei Kim with colleagues during the Indonesia International Internship",
+    "contact": [
+      {
+        "type": "email",
+        "text": "kti8250@naver.com",
+        "href": "mailto:kti8250@naver.com"
+      },
+      {
+        "type": "location",
+        "text": "대구광역시 북구 대학로 80\nDaegu, Korea"
+      },
+      {
+        "type": "linkedin",
+        "text": "LinkedIn",
+        "href": "https://www.linkedin.com/in/태이-김-a5720b375/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "education",
+      "title": "Education",
+      "layout": "timeline",
+      "logos": true,
+      "items": [
+        {
+          "date": "Mar. 2026 – Present",
+          "title": "Kyungpook National University",
+          "subtitle": "School of Computer Science and Engineering",
+          "role": "Bachelor Student",
+          "note": "GPA: 4.12 / 4.5",
+          "location": "Daegu, Korea",
+          "logo": "assets/logos/kyungpook-national-university.png"
+        },
+        {
+          "date": "Mar. 2024 – Feb. 2026",
+          "title": "Hanbat National University",
+          "subtitle": "Department of Artificial Intelligence Software",
+          "role": "B.S. in Artificial Intelligence Software",
+          "note": "GPA: 4.22 / 4.5",
+          "location": "Daejeon, Korea",
+          "logo": "assets/logos/hanbat-national-university.png"
+        }
+      ]
+    },
+    {
+      "id": "internship",
+      "title": "Internship Experience",
+      "nav": "Internship",
+      "layout": "timeline",
+      "logos": true,
+      "items": [
+        {
+          "date": "Jul. 2026 – Present",
+          "title": "Kyungpook National University",
+          "role": "Research Student",
+          "description": "Vision & Intelligent Systems Lab",
+          "location": "Daegu, Korea",
+          "logo": "assets/logos/kyungpook-national-university-mx0fx1090.png"
+        }
+      ]
+    },
+    {
+      "id": "publications",
+      "title": "Publications",
+      "layout": "publications",
+      "items": [
+        {
+          "title": "Multi-Stage Super-Resolution Feature Fusion for Human Pose Estimation from Synthetic Low-Resolution Thermal Images",
+          "authors": [
+            "Taei Kim",
+            "Seung-Yong Kim",
+            "*Jong-Taek Lee"
+          ],
+          "status": "To be presented",
+          "venue": "IEIE The Institute of Electronics and Information Engineers Sep. 2026",
+          "tags": [
+            "Super-Resolution",
+            "Human Pose Estimation",
+            "Thermal Imaging",
+            "Deep Learning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Skills & Techniques",
+      "nav": "Skills",
+      "layout": "grid",
+      "items": [
+        {
+          "label": "Programming Languages",
+          "value": "C/C++, Java, Python"
+        },
+        {
+          "label": "Frameworks",
+          "value": "Pandas, Matplotlib, PyTorch, Scikit-Learn, Keras, TensorFlow"
+        },
+        {
+          "label": "Platforms",
+          "value": "Amazon Web Services (EC2), Google Colab"
+        },
+        {
+          "label": "Operating Systems",
+          "value": "Windows, macOS, Ubuntu"
+        },
+        {
+          "label": "Applications",
+          "value": "Visual Studio Code, GitHub"
+        }
+      ]
+    },
+    {
+      "id": "awards",
+      "title": "Awards",
+      "layout": "list",
+      "items": [
+        {
+          "date": "Jul. 2025",
+          "title": "1st Prize — Hanbat Mobility Autonomous Driving Camp",
+          "detail": "Hanbat National University, Korea"
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "title": "Projects & Activities",
+      "nav": "Projects",
+      "layout": "timeline",
+      "items": [
+        {
+          "date": "Feb. 2026",
+          "title": "Indonesia International Internship",
+          "description": "TransTrack & Telkom University, Hanbat National University, SW University Project Group. Role: Project Manager & Computer Vision.",
+          "tags": [
+            "Computer Vision",
+            "Project Management"
+          ],
+          "images": [
+            {
+              "src": "assets/hero.jpg",
+              "caption": "test1"
+            },
+            {
+              "src": "assets/photos/projects-indonesia-international-internship-mx0gm2630.jpg",
+              "caption": "test2",
+              "w": 1800,
+              "h": 1165
+            }
+          ]
+        },
+        {
+          "date": "Aug. 2025",
+          "title": "Krafton Jungle Web Development Camp",
+          "description": "Intensive web development training program under Hanbat National University, SW University Project Group.",
+          "tags": [
+            "Web Development"
+          ]
+        },
+        {
+          "date": "Jul. 2025",
+          "title": "Hanbat Mobility Autonomous Driving Camp",
+          "description": "Autonomous driving project camp at Hanbat National University, SW University Project Group. Awarded 1st Prize.",
+          "tags": [
+            "Autonomous Driving",
+            "Computer Vision"
+          ]
+        },
+        {
+          "date": "Oct. 2024 – Feb. 2025",
+          "title": "(ASG) AI Study Group",
+          "description": "Collaborative study group with GIST Graduate Students and Hanbat National University undergraduate students. Non-official research circle focused on advanced AI topics.",
+          "tags": [
+            "AI",
+            "Machine Learning"
+          ]
+        },
+        {
+          "date": "Sep. 2024 – Dec. 2024",
+          "title": "Linear Algebra TA",
+          "description": "Teaching Assistant for Linear Algebra at Hanbat National University.",
+          "tags": [
+            "Teaching"
+          ]
+        },
+        {
+          "date": "Aug. 2024",
+          "title": "GLOBAL ENGINEERING PROJECT 2024",
+          "description": "International engineering project under Hanbat National University Engineering Education Center.",
+          "tags": [
+            "Engineering"
+          ]
+        },
+        {
+          "date": "Apr. 2024",
+          "title": "Gen AI Korea 2024",
+          "description": "Generative AI program hosted by the Ministry of Science and ICT, Korea.",
+          "tags": [
+            "Generative AI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scholarships",
+      "title": "Scholarships",
+      "layout": "list",
+      "items": [
+        {
+          "date": "Feb. 2025",
+          "title": "Linear TA Scholarship (Freshman)",
+          "detail": "1,000,000 KRW — Hanbat National University, Korea"
+        },
+        {
+          "date": "Feb. 2025",
+          "title": "Comparative Activities Mileage Scholarship",
+          "detail": "Hanbat National University, Korea"
+        },
+        {
+          "date": "Jan. 2025",
+          "title": "2024 Second Semester Major Excellence Scholarship",
+          "detail": "Half of tuition — Hanbat National University, SW University Project Group, Korea"
+        },
+        {
+          "date": "Jul. 2024",
+          "title": "2024 First Semester Major Excellence Scholarship",
+          "detail": "Half of tuition — Hanbat National University, SW University Project Group, Korea"
+        }
+      ]
+    },
+    {
+      "id": "language",
+      "title": "Language",
+      "layout": "pairs",
+      "items": [
+        {
+          "label": "Korean",
+          "value": "Native"
+        },
+        {
+          "label": "English",
+          "value": "Proficient — ETS TOEIC 880 (valid until Oct. 2027)"
+        }
+      ]
+    }
+  ]
+}
