@@ -29,6 +29,11 @@
         "href": "mailto:kti8250@naver.com"
       },
       {
+        "type": "email",
+        "text": "kti8250@knu.ac.kr",
+        "href": "mailto:kti8250@knu.ac.kr"
+      },
+      {
         "type": "location",
         "text": "대구광역시 북구 대학로 80\nDaegu, Korea"
       },
