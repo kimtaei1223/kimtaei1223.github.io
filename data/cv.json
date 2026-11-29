@@ -153,6 +153,28 @@
             "Human Pose Estimation",
             "Thermal Imaging",
             "Deep Learning"
+          ],
+          "images": [
+            {
+              "src": "assets/photos/publications-aisp2026-paper-01.jpg",
+              "w": 1132,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/publications-aisp2026-paper-02.jpg",
+              "w": 1132,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/publications-aisp2026-paper-03.jpg",
+              "w": 1132,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/publications-aisp2026-paper-04.jpg",
+              "w": 1132,
+              "h": 1600
+            }
           ]
         }
       ],
@@ -187,12 +209,6 @@
             {
               "src": "assets/hero.jpg",
               "caption": "test1"
-            },
-            {
-              "src": "assets/photos/projects-indonesia-international-internship-mx0gm2630.jpg",
-              "caption": "test2",
-              "w": 1800,
-              "h": 1165
             },
             {
               "src": "assets/photos/internship-transtrack-telkom-li-01.jpg",
