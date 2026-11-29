@@ -299,34 +299,6 @@
       "layout": "list",
       "items": [
         {
-          "date": "Oct. 2026",
-          "title": "2026 KNU Research Skill-Up Award",
-          "detail": "250,000 KRW — Kyungpook National University Library, Korea",
-          "images": [
-            {
-              "src": "assets/photos/awards-knu-research-skill-up-li-01.jpg",
-              "w": 915,
-              "h": 1280,
-              "caption": "Award"
-            },
-            {
-              "src": "assets/photos/awards-knu-research-skill-up-li-02.jpg",
-              "w": 1600,
-              "h": 1200
-            },
-            {
-              "src": "assets/photos/awards-knu-research-skill-up-li-03.jpg",
-              "w": 1600,
-              "h": 1200
-            },
-            {
-              "src": "assets/photos/awards-knu-research-skill-up-li-04.jpg",
-              "w": 720,
-              "h": 1280
-            }
-          ]
-        },
-        {
           "date": "Sep. 2026 – Dec. 2026",
           "title": "Undergraduate Researcher Stipend",
           "detail": "1,050,000 KRW — Kyungpook National University VIS LAB, Korea"
@@ -338,71 +310,8 @@
         },
         {
           "date": "Aug. 2026",
-          "title": "Physical-AI Autonomous Driving Camp Excellence Award",
-          "detail": "1,000,000 KRW — Kyungpook National University & Chonnam National University Software Education Institute, Korea",
-          "images": [
-            {
-              "src": "assets/photos/awards-physical-ai-camp-li-01.jpg",
-              "w": 1600,
-              "h": 900,
-              "caption": "Track"
-            },
-            {
-              "src": "assets/photos/awards-physical-ai-camp-li-02.jpg",
-              "w": 1600,
-              "h": 747,
-              "caption": "MyTeam"
-            },
-            {
-              "src": "assets/photos/awards-physical-ai-camp-li-03.jpg",
-              "w": 1600,
-              "h": 746,
-              "caption": "Award"
-            }
-          ]
-        },
-        {
-          "date": "Aug. 2026",
           "title": "2026-First Semester Academic Excellence Scholarship",
           "detail": "407,000 KRW — Kyungpook National University, Korea"
-        },
-        {
-          "date": "Jul. 2025",
-          "title": "Hanbat Mobility Autonomous Camp, University President's Award",
-          "detail": "360,000 KRW — Hanbat National University, Korea",
-          "images": [
-            {
-              "src": "assets/photos/awards-hanbat-mobility-camp-li-01.jpg",
-              "w": 908,
-              "h": 1280,
-              "caption": "Award"
-            },
-            {
-              "src": "assets/photos/awards-hanbat-mobility-camp-li-02.jpg",
-              "w": 1280,
-              "h": 1280
-            },
-            {
-              "src": "assets/photos/awards-hanbat-mobility-camp-li-03.jpg",
-              "w": 905,
-              "h": 1280
-            },
-            {
-              "src": "assets/photos/awards-hanbat-mobility-camp-li-04.jpg",
-              "w": 905,
-              "h": 1280
-            },
-            {
-              "src": "assets/photos/awards-hanbat-mobility-camp-li-05.jpg",
-              "w": 905,
-              "h": 1280
-            },
-            {
-              "src": "assets/photos/awards-hanbat-mobility-camp-li-06.jpg",
-              "w": 905,
-              "h": 1280
-            }
-          ]
         },
         {
           "date": "Aug. 2025",
@@ -436,6 +345,7 @@
           "date": "Sep. 2026 – Oct. 2026",
           "title": "2026 KNU Research Skill-Up",
           "description": "Kyungpook National University Library, Korea",
+          "note": "Award · 250,000 KRW",
           "images": [
             {
               "src": "assets/photos/projects-2026-knu-research-skill-up-01.jpg",
@@ -471,6 +381,27 @@
               "src": "assets/photos/projects-2026-knu-research-skill-up-07.jpg",
               "w": 800,
               "h": 1420
+            },
+            {
+              "src": "assets/photos/awards-knu-research-skill-up-li-01.jpg",
+              "w": 915,
+              "h": 1280,
+              "caption": "Award"
+            },
+            {
+              "src": "assets/photos/awards-knu-research-skill-up-li-02.jpg",
+              "w": 1600,
+              "h": 1200
+            },
+            {
+              "src": "assets/photos/awards-knu-research-skill-up-li-03.jpg",
+              "w": 1600,
+              "h": 1200
+            },
+            {
+              "src": "assets/photos/awards-knu-research-skill-up-li-04.jpg",
+              "w": 720,
+              "h": 1280
             }
           ]
         },
@@ -478,6 +409,7 @@
           "date": "Sep. 2026",
           "title": "Physical-AI Autonomous Driving Camp",
           "description": "Kyungpook National University & Chonnam National University Software Education Institute, Korea",
+          "note": "Excellence Award · 1,000,000 KRW",
           "images": [
             {
               "src": "assets/photos/projects-physical-ai-autonomous-driving-camp-01.jpg",
@@ -548,6 +480,24 @@
               "src": "assets/photos/projects-physical-ai-autonomous-driving-camp-14.jpg",
               "w": 1600,
               "h": 1200
+            },
+            {
+              "src": "assets/photos/awards-physical-ai-camp-li-01.jpg",
+              "w": 1600,
+              "h": 900,
+              "caption": "Track"
+            },
+            {
+              "src": "assets/photos/awards-physical-ai-camp-li-02.jpg",
+              "w": 1600,
+              "h": 747,
+              "caption": "MyTeam"
+            },
+            {
+              "src": "assets/photos/awards-physical-ai-camp-li-03.jpg",
+              "w": 1600,
+              "h": 746,
+              "caption": "Award"
             }
           ]
         },
@@ -595,6 +545,7 @@
           "date": "Jul. 2025",
           "title": "Hanbat Mobility Autonomous Camp",
           "description": "Autonomous driving project camp at Hanbat National University, SW University Project Group. Awarded the University President's Award.",
+          "note": "University President's Award · 360,000 KRW",
           "tags": [
             "Autonomous Driving",
             "Computer Vision"
@@ -628,6 +579,31 @@
             {
               "src": "assets/photos/projects-hanbat-mobility-camp-li-06.jpg",
               "w": 597,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/awards-hanbat-mobility-camp-li-02.jpg",
+              "w": 1280,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/awards-hanbat-mobility-camp-li-03.jpg",
+              "w": 905,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/awards-hanbat-mobility-camp-li-04.jpg",
+              "w": 905,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/awards-hanbat-mobility-camp-li-05.jpg",
+              "w": 905,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/awards-hanbat-mobility-camp-li-06.jpg",
+              "w": 905,
               "h": 1280
             }
           ]
