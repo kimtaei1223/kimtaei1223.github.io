@@ -45,6 +45,11 @@
         "type": "linkedin",
         "text": "LinkedIn",
         "href": "https://www.linkedin.com/in/태이-김-a5720b375/"
+      },
+      {
+        "type": "github",
+        "text": "GitHub",
+        "href": "https://github.com/kimtaei1223"
       }
     ]
   },
@@ -74,116 +79,6 @@
           "logo": "assets/logos/hanbat-national-university.png"
         }
       ]
-    },
-    {
-      "id": "skills",
-      "title": "Skills & Techniques",
-      "nav": "Skills",
-      "layout": "grid",
-      "items": [
-        {
-          "label": "Programming Languages",
-          "value": "C/C++, Java, Python"
-        },
-        {
-          "label": "Frameworks",
-          "value": "Pandas, Matplotlib, PyTorch, Scikit-Learn, Keras, TensorFlow"
-        },
-        {
-          "label": "Platforms",
-          "value": "Amazon Web Services (EC2), Google Colab"
-        },
-        {
-          "label": "Operating Systems",
-          "value": "Windows, macOS, Ubuntu"
-        },
-        {
-          "label": "Applications",
-          "value": "Visual Studio Code, GitHub"
-        }
-      ]
-    },
-    {
-      "id": "publications",
-      "title": "Publications (Domestic)",
-      "layout": "publications",
-      "items": [
-        {
-          "title": "TBD",
-          "authors": [
-            "Tae-I Kim"
-          ],
-          "venue": "KICS 2027 (2026)"
-        },
-        {
-          "title": "Query-Type-Dependent Performance and Token Usage of RAG and LLM Wikis on Matter Technical Documents",
-          "authors": [
-            "Tae-I Kim",
-            "Jongwon Park",
-            "Dongsu Lee",
-            "Chaehee Jeong",
-            "Jaeduck Oh",
-            "*Dongkyun Kim"
-          ],
-          "venue": "KSC2026 (2026)",
-          "images": [
-            {
-              "src": "assets/photos/publications-ksc2026-01.jpg",
-              "w": 1600,
-              "h": 1200
-            },
-            {
-              "src": "assets/photos/publications-ksc2026-02.jpg",
-              "w": 1600,
-              "h": 900
-            },
-            {
-              "src": "assets/photos/publications-ksc2026-03.jpg",
-              "w": 1600,
-              "h": 1200
-            }
-          ]
-        },
-        {
-          "title": "Baseline-Preserving Super-Resolution Feature Fusion for Human Pose Estimation from Multi-Scale Low-Resolution Thermal Images",
-          "link": "assets/papers/aisp2026-baseline-preserving-sr-feature-fusion.pdf",
-          "authors": [
-            "Taei Kim",
-            "Seung-Yong Kim",
-            "*Jong-Taek Lee"
-          ],
-          "venue": "IEIE (The Institute of Electronics and Information Engineers) (2026)",
-          "tags": [
-            "Super-Resolution",
-            "Human Pose Estimation",
-            "Thermal Imaging",
-            "Deep Learning"
-          ],
-          "images": [
-            {
-              "src": "assets/photos/publications-aisp2026-paper-01.jpg",
-              "w": 1132,
-              "h": 1600
-            },
-            {
-              "src": "assets/photos/publications-aisp2026-paper-02.jpg",
-              "w": 1132,
-              "h": 1600
-            },
-            {
-              "src": "assets/photos/publications-aisp2026-paper-03.jpg",
-              "w": 1132,
-              "h": 1600
-            },
-            {
-              "src": "assets/photos/publications-aisp2026-paper-04.jpg",
-              "w": 1132,
-              "h": 1600
-            }
-          ]
-        }
-      ],
-      "nav": "Publications"
     },
     {
       "id": "internship",
@@ -250,20 +145,83 @@
       ]
     },
     {
-      "id": "conferences",
-      "title": "Conferences",
+      "id": "publications",
+      "title": "Publications (Domestic)",
       "layout": "publications",
       "items": [
         {
-          "title": "The 36th Conference on Artificial Intelligence and Signal Processing (AISP 2026)",
+          "title": "TBD",
+          "authors": [
+            "Tae-I Kim"
+          ],
+          "venue": "KICS 2027 (2026)"
+        },
+        {
+          "title": "Query-Type-Dependent Performance and Token Usage of RAG and LLM Wikis on Matter Technical Documents",
+          "authors": [
+            "Tae-I Kim",
+            "Jongwon Park",
+            "Dongsu Lee",
+            "Chaehee Jeong",
+            "Jaeduck Oh",
+            "*Dongkyun Kim"
+          ],
+          "venue": "KSC2026 (2026)",
+          "images": [
+            {
+              "src": "assets/photos/publications-ksc2026-01.jpg",
+              "w": 1600,
+              "h": 1200
+            },
+            {
+              "src": "assets/photos/publications-ksc2026-02.jpg",
+              "w": 1600,
+              "h": 900
+            },
+            {
+              "src": "assets/photos/publications-ksc2026-03.jpg",
+              "w": 1600,
+              "h": 1200
+            }
+          ]
+        },
+        {
+          "title": "Baseline-Preserving Super-Resolution Feature Fusion for Human Pose Estimation from Multi-Scale Low-Resolution Thermal Images",
+          "link": "assets/papers/aisp2026-baseline-preserving-sr-feature-fusion.pdf",
           "authors": [
             "Taei Kim",
             "Seung-Yong Kim",
             "*Jong-Taek Lee"
           ],
           "status": "Poster",
-          "venue": "IEIE (The Institute of Electronics and Information Engineers), Seoul, Korea · Sep. 2026",
+          "venue": "The 36th Conference on Artificial Intelligence and Signal Processing (AISP 2026) · IEIE (The Institute of Electronics and Information Engineers), Seoul, Korea · Sep. 2026",
+          "tags": [
+            "Super-Resolution",
+            "Human Pose Estimation",
+            "Thermal Imaging",
+            "Deep Learning"
+          ],
           "images": [
+            {
+              "src": "assets/photos/publications-aisp2026-paper-01.jpg",
+              "w": 1132,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/publications-aisp2026-paper-02.jpg",
+              "w": 1132,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/publications-aisp2026-paper-03.jpg",
+              "w": 1132,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/publications-aisp2026-paper-04.jpg",
+              "w": 1132,
+              "h": 1600
+            },
             {
               "src": "assets/photos/conferences-aisp-2026-01.jpg",
               "w": 1600,
@@ -326,7 +284,14 @@
             }
           ]
         }
-      ]
+      ],
+      "nav": "Publications"
+    },
+    {
+      "id": "conferences",
+      "title": "Conferences",
+      "layout": "publications",
+      "items": []
     },
     {
       "id": "awards",
@@ -742,6 +707,34 @@
           "tags": [
             "Generative AI"
           ]
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Skills & Techniques",
+      "nav": "Skills",
+      "layout": "grid",
+      "items": [
+        {
+          "label": "Programming Languages",
+          "value": "C/C++, Java, Python"
+        },
+        {
+          "label": "Frameworks",
+          "value": "Pandas, Matplotlib, PyTorch, Scikit-Learn, Keras, TensorFlow"
+        },
+        {
+          "label": "Platforms",
+          "value": "Amazon Web Services (EC2), Google Colab"
+        },
+        {
+          "label": "Operating Systems",
+          "value": "Windows, macOS, Ubuntu"
+        },
+        {
+          "label": "Applications",
+          "value": "Visual Studio Code, GitHub"
         }
       ]
     },
