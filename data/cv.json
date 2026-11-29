@@ -726,7 +726,14 @@
         },
         {
           "label": "English",
-          "value": "Proficient — ETS TOEIC 880 (valid until Oct. 26, 2027)"
+          "value": "Proficient — ETS TOEIC 880 (valid until Oct. 26, 2027)",
+          "images": [
+            {
+              "src": "assets/photos/language-english-01.jpg",
+              "w": 904,
+              "h": 1280
+            }
+          ]
         }
       ]
     },
