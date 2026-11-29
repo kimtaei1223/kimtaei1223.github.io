@@ -738,23 +738,203 @@
       "items": [
         {
           "label": "May 2024",
-          "value": "AWS SUMMIT SEOUL"
+          "value": "AWS SUMMIT SEOUL",
+          "images": [
+            {
+              "src": "assets/photos/events-aws-summit-seoul-01.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/events-aws-summit-seoul-02.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/events-aws-summit-seoul-03.jpg",
+              "w": 901,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/events-aws-summit-seoul-04.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/events-aws-summit-seoul-05.jpg",
+              "w": 1600,
+              "h": 901
+            }
+          ]
         },
         {
           "label": "Oct. 2024",
-          "value": "GIST AI OPENLAB"
+          "value": "GIST AI OPENLAB",
+          "images": [
+            {
+              "src": "assets/photos/events-gist-ai-openlab-01.jpg",
+              "w": 1600,
+              "h": 747
+            },
+            {
+              "src": "assets/photos/events-gist-ai-openlab-02.jpg",
+              "w": 1600,
+              "h": 747
+            },
+            {
+              "src": "assets/photos/events-gist-ai-openlab-03.jpg",
+              "w": 1600,
+              "h": 747
+            },
+            {
+              "src": "assets/photos/events-gist-ai-openlab-04.jpg",
+              "w": 1600,
+              "h": 747
+            },
+            {
+              "src": "assets/photos/events-gist-ai-openlab-05.jpg",
+              "w": 1600,
+              "h": 747
+            },
+            {
+              "src": "assets/photos/events-gist-ai-openlab-06.jpg",
+              "w": 747,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/events-gist-ai-openlab-07.jpg",
+              "w": 747,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/events-gist-ai-openlab-08.jpg",
+              "w": 1600,
+              "h": 747
+            }
+          ]
         },
         {
           "label": "Mar. 2025",
-          "value": "GIST Machine Engineering OPENLAB"
+          "value": "GIST Machine Engineering OPENLAB",
+          "images": [
+            {
+              "src": "assets/photos/events-gist-machine-engineering-openlab-01.jpg",
+              "w": 1440,
+              "h": 1440
+            },
+            {
+              "src": "assets/photos/events-gist-machine-engineering-openlab-02.jpg",
+              "w": 1440,
+              "h": 1440
+            },
+            {
+              "src": "assets/photos/events-gist-machine-engineering-openlab-03.jpg",
+              "w": 1440,
+              "h": 1440
+            },
+            {
+              "src": "assets/photos/events-gist-machine-engineering-openlab-04.jpg",
+              "w": 747,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/events-gist-machine-engineering-openlab-05.jpg",
+              "w": 747,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/events-gist-machine-engineering-openlab-06.jpg",
+              "w": 747,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/events-gist-machine-engineering-openlab-07.jpg",
+              "w": 747,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/events-gist-machine-engineering-openlab-08.jpg",
+              "w": 747,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/events-gist-machine-engineering-openlab-09.jpg",
+              "w": 1587,
+              "h": 741
+            }
+          ]
         },
         {
           "label": "Apr. 2025",
-          "value": "DGIST CS OPENLAB"
+          "value": "DGIST CS OPENLAB",
+          "images": [
+            {
+              "src": "assets/photos/events-dgist-cs-openlab-01.jpg",
+              "w": 747,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/events-dgist-cs-openlab-02.jpg",
+              "w": 747,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/events-dgist-cs-openlab-03.jpg",
+              "w": 747,
+              "h": 1600
+            }
+          ]
         },
         {
           "label": "Jun. 2025",
-          "value": "GIST EECS OPENLAB"
+          "value": "GIST EECS OPENLAB",
+          "images": [
+            {
+              "src": "assets/photos/events-gist-eecs-openlab-01.jpg",
+              "w": 864,
+              "h": 1536
+            },
+            {
+              "src": "assets/photos/events-gist-eecs-openlab-02.jpg",
+              "w": 747,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/events-gist-eecs-openlab-03.jpg",
+              "w": 864,
+              "h": 1536
+            },
+            {
+              "src": "assets/photos/events-gist-eecs-openlab-04.jpg",
+              "w": 747,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/events-gist-eecs-openlab-05.jpg",
+              "w": 747,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/events-gist-eecs-openlab-06.jpg",
+              "w": 747,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/events-gist-eecs-openlab-07.jpg",
+              "w": 747,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/events-gist-eecs-openlab-08.jpg",
+              "w": 747,
+              "h": 1600
+            },
+            {
+              "src": "assets/photos/events-gist-eecs-openlab-09.jpg",
+              "w": 1600,
+              "h": 747
+            }
+          ]
         },
         {
           "label": "Mar. 2026",
