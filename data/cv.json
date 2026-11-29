@@ -201,6 +201,7 @@
           "role": "Intern",
           "description": "Project Manager & Computer Vision",
           "location": "Indonesia",
+          "logo": "assets/logos/transtrack.png",
           "tags": [
             "Computer Vision",
             "Project Management"
