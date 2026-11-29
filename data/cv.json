@@ -121,7 +121,24 @@
             "Jaeduck Oh",
             "*Dongkyun Kim"
           ],
-          "venue": "KSC2026 (2026)"
+          "venue": "KSC2026 (2026)",
+          "images": [
+            {
+              "src": "assets/photos/publications-ksc2026-01.jpg",
+              "w": 1600,
+              "h": 1200
+            },
+            {
+              "src": "assets/photos/publications-ksc2026-02.jpg",
+              "w": 1600,
+              "h": 900
+            },
+            {
+              "src": "assets/photos/publications-ksc2026-03.jpg",
+              "w": 1600,
+              "h": 1200
+            }
+          ]
         },
         {
           "title": "Baseline-Preserving Super-Resolution Feature Fusion for Human Pose Estimation from Multi-Scale Low-Resolution Thermal Images",
@@ -194,7 +211,69 @@
             "*Jong-Taek Lee"
           ],
           "status": "Poster",
-          "venue": "IEIE (The Institute of Electronics and Information Engineers), Seoul, Korea · Sep. 2026"
+          "venue": "IEIE (The Institute of Electronics and Information Engineers), Seoul, Korea · Sep. 2026",
+          "images": [
+            {
+              "src": "assets/photos/conferences-aisp-2026-01.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/conferences-aisp-2026-02.jpg",
+              "w": 800,
+              "h": 1420
+            },
+            {
+              "src": "assets/photos/conferences-aisp-2026-03.jpg",
+              "w": 800,
+              "h": 1420
+            },
+            {
+              "src": "assets/photos/conferences-aisp-2026-04.jpg",
+              "w": 800,
+              "h": 1420
+            },
+            {
+              "src": "assets/photos/conferences-aisp-2026-05.jpg",
+              "w": 800,
+              "h": 1420
+            },
+            {
+              "src": "assets/photos/conferences-aisp-2026-06.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/conferences-aisp-2026-07.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/conferences-aisp-2026-08.jpg",
+              "w": 800,
+              "h": 1420
+            },
+            {
+              "src": "assets/photos/conferences-aisp-2026-09.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/conferences-aisp-2026-10.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/conferences-aisp-2026-11.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/conferences-aisp-2026-12.jpg",
+              "w": 1600,
+              "h": 901
+            }
+          ]
         }
       ]
     },
@@ -264,12 +343,121 @@
         {
           "date": "Sep. 2026 – Oct. 2026",
           "title": "2026 KNU Research Skill-Up",
-          "description": "Kyungpook National University Library, Korea"
+          "description": "Kyungpook National University Library, Korea",
+          "images": [
+            {
+              "src": "assets/photos/projects-2026-knu-research-skill-up-01.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/projects-2026-knu-research-skill-up-02.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/projects-2026-knu-research-skill-up-03.jpg",
+              "w": 800,
+              "h": 1420
+            },
+            {
+              "src": "assets/photos/projects-2026-knu-research-skill-up-04.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/projects-2026-knu-research-skill-up-05.jpg",
+              "w": 716,
+              "h": 1536
+            },
+            {
+              "src": "assets/photos/projects-2026-knu-research-skill-up-06.jpg",
+              "w": 800,
+              "h": 1420
+            },
+            {
+              "src": "assets/photos/projects-2026-knu-research-skill-up-07.jpg",
+              "w": 800,
+              "h": 1420
+            }
+          ]
         },
         {
           "date": "Sep. 2026",
           "title": "Physical-AI Autonomous Driving Camp",
-          "description": "Kyungpook National University & Chonnam National University Software Education Institute, Korea"
+          "description": "Kyungpook National University & Chonnam National University Software Education Institute, Korea",
+          "images": [
+            {
+              "src": "assets/photos/projects-physical-ai-autonomous-driving-camp-01.jpg",
+              "w": 800,
+              "h": 1420
+            },
+            {
+              "src": "assets/photos/projects-physical-ai-autonomous-driving-camp-02.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/projects-physical-ai-autonomous-driving-camp-03.jpg",
+              "w": 1365,
+              "h": 807
+            },
+            {
+              "src": "assets/photos/projects-physical-ai-autonomous-driving-camp-04.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/projects-physical-ai-autonomous-driving-camp-05.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/projects-physical-ai-autonomous-driving-camp-06.jpg",
+              "w": 1600,
+              "h": 746
+            },
+            {
+              "src": "assets/photos/projects-physical-ai-autonomous-driving-camp-07.jpg",
+              "w": 1600,
+              "h": 746
+            },
+            {
+              "src": "assets/photos/projects-physical-ai-autonomous-driving-camp-08.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/projects-physical-ai-autonomous-driving-camp-09.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/projects-physical-ai-autonomous-driving-camp-10.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/projects-physical-ai-autonomous-driving-camp-11.jpg",
+              "w": 1600,
+              "h": 746
+            },
+            {
+              "src": "assets/photos/projects-physical-ai-autonomous-driving-camp-12.jpg",
+              "w": 1600,
+              "h": 746
+            },
+            {
+              "src": "assets/photos/projects-physical-ai-autonomous-driving-camp-13.jpg",
+              "w": 1600,
+              "h": 1200
+            },
+            {
+              "src": "assets/photos/projects-physical-ai-autonomous-driving-camp-14.jpg",
+              "w": 1600,
+              "h": 1200
+            }
+          ]
         },
         {
           "date": "Aug. 2025",
@@ -361,11 +549,80 @@
         },
         {
           "label": "May 2026",
-          "value": "AI EXPO 2026"
+          "value": "AI EXPO 2026",
+          "images": [
+            {
+              "src": "assets/photos/events-ai-expo-2026-01.jpg",
+              "w": 1600,
+              "h": 746
+            },
+            {
+              "src": "assets/photos/events-ai-expo-2026-02.jpg",
+              "w": 800,
+              "h": 1420
+            },
+            {
+              "src": "assets/photos/events-ai-expo-2026-03.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/events-ai-expo-2026-04.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/events-ai-expo-2026-05.jpg",
+              "w": 800,
+              "h": 1422
+            }
+          ]
         },
         {
           "label": "Jul. 2026",
-          "value": "The 9th Defense Science and Technology Fair"
+          "value": "The 9th Defense Science and Technology Fair",
+          "images": [
+            {
+              "src": "assets/photos/events-defense-science-and-technology-fair-01.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/events-defense-science-and-technology-fair-02.jpg",
+              "w": 789,
+              "h": 1536
+            },
+            {
+              "src": "assets/photos/events-defense-science-and-technology-fair-03.jpg",
+              "w": 1280,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/events-defense-science-and-technology-fair-04.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/events-defense-science-and-technology-fair-05.jpg",
+              "w": 800,
+              "h": 1420
+            },
+            {
+              "src": "assets/photos/events-defense-science-and-technology-fair-06.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/events-defense-science-and-technology-fair-07.jpg",
+              "w": 1600,
+              "h": 901
+            },
+            {
+              "src": "assets/photos/events-defense-science-and-technology-fair-08.jpg",
+              "w": 1600,
+              "h": 901
+            }
+          ]
         }
       ]
     }
