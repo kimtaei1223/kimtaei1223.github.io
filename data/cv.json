@@ -193,6 +193,36 @@
               "caption": "test2",
               "w": 1800,
               "h": 1165
+            },
+            {
+              "src": "assets/photos/internship-transtrack-telkom-li-01.jpg",
+              "w": 1123,
+              "h": 794
+            },
+            {
+              "src": "assets/photos/internship-transtrack-telkom-li-02.jpg",
+              "w": 905,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/internship-transtrack-telkom-li-03.jpg",
+              "w": 905,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/internship-transtrack-telkom-li-04.jpg",
+              "w": 1600,
+              "h": 1200
+            },
+            {
+              "src": "assets/photos/internship-transtrack-telkom-li-05.jpg",
+              "w": 1600,
+              "h": 900
+            },
+            {
+              "src": "assets/photos/internship-transtrack-telkom-li-06.jpg",
+              "w": 720,
+              "h": 1280
             }
           ]
         }
@@ -285,7 +315,30 @@
         {
           "date": "Oct. 2026",
           "title": "2026 KNU Research Skill-Up Award",
-          "detail": "250,000 KRW — Kyungpook National University Library, Korea"
+          "detail": "250,000 KRW — Kyungpook National University Library, Korea",
+          "images": [
+            {
+              "src": "assets/photos/awards-knu-research-skill-up-li-01.jpg",
+              "w": 915,
+              "h": 1280,
+              "caption": "Award"
+            },
+            {
+              "src": "assets/photos/awards-knu-research-skill-up-li-02.jpg",
+              "w": 1600,
+              "h": 1200
+            },
+            {
+              "src": "assets/photos/awards-knu-research-skill-up-li-03.jpg",
+              "w": 1600,
+              "h": 1200
+            },
+            {
+              "src": "assets/photos/awards-knu-research-skill-up-li-04.jpg",
+              "w": 720,
+              "h": 1280
+            }
+          ]
         },
         {
           "date": "Sep. 2026 – Dec. 2026",
@@ -300,7 +353,27 @@
         {
           "date": "Aug. 2026",
           "title": "Physical-AI Autonomous Driving Camp Excellence Award",
-          "detail": "1,000,000 KRW — Kyungpook National University & Chonnam National University Software Education Institute, Korea"
+          "detail": "1,000,000 KRW — Kyungpook National University & Chonnam National University Software Education Institute, Korea",
+          "images": [
+            {
+              "src": "assets/photos/awards-physical-ai-camp-li-01.jpg",
+              "w": 1600,
+              "h": 900,
+              "caption": "Track"
+            },
+            {
+              "src": "assets/photos/awards-physical-ai-camp-li-02.jpg",
+              "w": 1600,
+              "h": 747,
+              "caption": "MyTeam"
+            },
+            {
+              "src": "assets/photos/awards-physical-ai-camp-li-03.jpg",
+              "w": 1600,
+              "h": 746,
+              "caption": "Award"
+            }
+          ]
         },
         {
           "date": "Aug. 2026",
@@ -310,7 +383,40 @@
         {
           "date": "Jul. 2025",
           "title": "Hanbat Mobility Autonomous Camp, University President's Award",
-          "detail": "360,000 KRW — Hanbat National University, Korea"
+          "detail": "360,000 KRW — Hanbat National University, Korea",
+          "images": [
+            {
+              "src": "assets/photos/awards-hanbat-mobility-camp-li-01.jpg",
+              "w": 908,
+              "h": 1280,
+              "caption": "Award"
+            },
+            {
+              "src": "assets/photos/awards-hanbat-mobility-camp-li-02.jpg",
+              "w": 1280,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/awards-hanbat-mobility-camp-li-03.jpg",
+              "w": 905,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/awards-hanbat-mobility-camp-li-04.jpg",
+              "w": 905,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/awards-hanbat-mobility-camp-li-05.jpg",
+              "w": 905,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/awards-hanbat-mobility-camp-li-06.jpg",
+              "w": 905,
+              "h": 1280
+            }
+          ]
         },
         {
           "date": "Aug. 2025",
@@ -465,6 +571,38 @@
           "description": "Intensive web development training program under Hanbat National University, SW University Project Group.",
           "tags": [
             "Web Development"
+          ],
+          "images": [
+            {
+              "src": "assets/photos/projects-krafton-jungle-li-01.jpg",
+              "w": 867,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/projects-krafton-jungle-li-02.jpg",
+              "w": 1600,
+              "h": 900
+            },
+            {
+              "src": "assets/photos/projects-krafton-jungle-li-03.jpg",
+              "w": 1600,
+              "h": 747
+            },
+            {
+              "src": "assets/photos/projects-krafton-jungle-li-04.jpg",
+              "w": 1600,
+              "h": 900
+            },
+            {
+              "src": "assets/photos/projects-krafton-jungle-li-05.jpg",
+              "w": 1600,
+              "h": 747
+            },
+            {
+              "src": "assets/photos/projects-krafton-jungle-li-06.jpg",
+              "w": 1440,
+              "h": 810
+            }
           ]
         },
         {
@@ -474,6 +612,38 @@
           "tags": [
             "Autonomous Driving",
             "Computer Vision"
+          ],
+          "images": [
+            {
+              "src": "assets/photos/projects-hanbat-mobility-camp-li-01.jpg",
+              "w": 908,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/projects-hanbat-mobility-camp-li-02.jpg",
+              "w": 956,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/projects-hanbat-mobility-camp-li-03.jpg",
+              "w": 1600,
+              "h": 747
+            },
+            {
+              "src": "assets/photos/projects-hanbat-mobility-camp-li-04.jpg",
+              "w": 1280,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/projects-hanbat-mobility-camp-li-05.jpg",
+              "w": 1600,
+              "h": 747
+            },
+            {
+              "src": "assets/photos/projects-hanbat-mobility-camp-li-06.jpg",
+              "w": 597,
+              "h": 1280
+            }
           ]
         },
         {
@@ -482,6 +652,58 @@
           "description": "International engineering project under Hanbat National University Engineering Education Center.",
           "tags": [
             "Engineering"
+          ],
+          "images": [
+            {
+              "src": "assets/photos/projects-global-engineering-project-li-01.jpg",
+              "w": 905,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/projects-global-engineering-project-li-02.jpg",
+              "w": 905,
+              "h": 1280
+            },
+            {
+              "src": "assets/photos/projects-global-engineering-project-li-03.jpg",
+              "w": 1600,
+              "h": 1200
+            },
+            {
+              "src": "assets/photos/projects-global-engineering-project-li-04.jpg",
+              "w": 1600,
+              "h": 908
+            },
+            {
+              "src": "assets/photos/projects-global-engineering-project-li-05.jpg",
+              "w": 1600,
+              "h": 747
+            },
+            {
+              "src": "assets/photos/projects-global-engineering-project-li-06.jpg",
+              "w": 1600,
+              "h": 910
+            },
+            {
+              "src": "assets/photos/projects-global-engineering-project-li-07.jpg",
+              "w": 450,
+              "h": 1000
+            },
+            {
+              "src": "assets/photos/projects-global-engineering-project-li-08.jpg",
+              "w": 270,
+              "h": 480
+            },
+            {
+              "src": "assets/photos/projects-global-engineering-project-li-09.jpg",
+              "w": 500,
+              "h": 225
+            },
+            {
+              "src": "assets/photos/projects-global-engineering-project-li-10.jpg",
+              "w": 843,
+              "h": 1124
+            }
           ]
         },
         {
