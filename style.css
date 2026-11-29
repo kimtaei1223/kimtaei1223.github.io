@@ -39,6 +39,14 @@ a { color: inherit; text-decoration: none; }
 }
 .nav-links { display: flex; align-items: center; gap: 1.25rem; overflow-x: auto; scrollbar-width: none; }
 .nav-links::-webkit-scrollbar { display: none; }
+/* 메뉴가 화면보다 길 때: 오른쪽 끝을 흐리게 해서 옆으로 넘길 수 있음을 알린다. */
+@media (max-width: 899.98px) {
+  .nav-links {
+    padding-right: 1.75rem;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.25rem), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 2.25rem), transparent);
+  }
+}
 .nav-links a {
   font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase;
   white-space: nowrap; color: rgb(255 255 255 / .4); transition: color .15s;
@@ -52,7 +60,8 @@ a { color: inherit; text-decoration: none; }
 .hero-bg img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .hero-bg::after {
   content: ""; position: absolute; inset: 0;
-  background: linear-gradient(to bottom, rgb(0 0 0 / .75), rgb(0 0 0 / .7), rgb(0 0 0 / .85));
+  /* 좁은 화면에서는 글이 사진 전체를 덮으므로 더 어둡게 깐다. */
+  background: linear-gradient(to bottom, rgb(0 0 0 / .86), rgb(0 0 0 / .84), rgb(0 0 0 / .92));
 }
 .hero-in { position: relative; padding-top: 6rem; padding-bottom: 5rem; }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 3rem; align-items: start; }
@@ -169,8 +178,18 @@ a.contact-row:hover { color: #fff; }
   background: none; border: 0;
 }
 .logo img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; }
-/* 어두운 바탕에서는 로고의 회색 글자가 안 보이므로 흰 칸 위에 놓는다. */
-.sec.dark .logo:not(.empty) { justify-content: center; padding: .4rem .6rem; background: #fff; }
+/* 어두운 바탕에서는 로고의 회색 글자가 안 보인다.
+   바탕이 투명한 로고는 통째로 흰색으로 바꿔 보여 주고, 바탕이 칠해진 로고(.boxed)만 흰 칸 위에 놓는다. */
+.sec.dark .logo:not(.empty):not(.boxed) img { filter: brightness(0) invert(1); opacity: .9; }
+.sec.dark .logo.boxed { justify-content: center; padding: .4rem .6rem; background: #fff; }
+
+/* 좁은 화면: 지역을 기간과 같은 줄 오른쪽에 둔다(사진 버튼 아래로 밀리지 않게). */
+@media (max-width: 767.98px) {
+  .row.tl.has-loc { grid-template-columns: minmax(0, 1fr) auto; }
+  .row.tl.has-loc > .t-date { grid-column: 1; grid-row: 1; }
+  .row.tl.has-loc > .t-loc { grid-column: 2; grid-row: 1; padding-top: .125rem; text-align: right; }
+  .row.tl.has-loc > .t-body { grid-column: 1 / -1; }
+}
 
 /* ---------- 모양 2: 논문 ---------- */
 
@@ -323,6 +342,12 @@ a.contact-row:hover { color: #fff; }
 @media (min-width: 768px) {
   .wrap { padding-left: 3rem; padding-right: 3rem; }
   .hero h1 { font-size: 3.75rem; }
+  /* 넓은 화면: 글이 놓이는 왼쪽(소개)과 오른쪽 끝(연락처)만 더 어둡게, 가운데는 사진이 보이게. */
+  .hero-bg::after {
+    background:
+      linear-gradient(to right, rgb(0 0 0 / .62), rgb(0 0 0 / .3) 55%, rgb(0 0 0 / 0) 72%, rgb(0 0 0 / .4)),
+      linear-gradient(to bottom, rgb(0 0 0 / .72), rgb(0 0 0 / .68), rgb(0 0 0 / .85));
+  }
   .hero-grid { grid-template-columns: minmax(0, 1fr) 220px; }
   .row.tl { grid-template-columns: 160px minmax(0, 1fr); }
   .row.tl.has-loc { grid-template-columns: 160px minmax(0, 1fr) auto; }

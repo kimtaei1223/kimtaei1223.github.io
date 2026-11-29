@@ -98,6 +98,25 @@
   const tags = (list) =>
     Array.isArray(list) && list.length ? h('div', 'tags', list.map((t) => h('span', 'tag', String(t)))) : null;
 
+  // 로고 그림의 바탕이 투명한지 본다(작게 줄여 투명한 점이 충분한지 센다).
+  // 어두운 섹션에서 투명 로고는 흰색으로 바꿔 보여 주고, 아니면 흰 칸 위에 놓는다(style.css).
+  // 확인할 수 없으면(다른 사이트의 그림 등) 바탕이 칠해진 것으로 본다.
+  const hasClearBackground = (img) => {
+    try {
+      const n = 16;
+      const c = document.createElement('canvas');
+      c.width = n; c.height = n;
+      const g = c.getContext('2d');
+      g.drawImage(img, 0, 0, n, n);
+      const px = g.getImageData(0, 0, n, n).data;
+      let clear = 0;
+      for (let i = 3; i < px.length; i += 4) if (px[i] < 32) clear++;
+      return clear >= n;
+    } catch (e) {
+      return false;
+    }
+  };
+
   // 제목 앞에 놓이는 로고 칸. 로고를 쓰는 섹션에서만 만든다.
   // 편집 모드에서는 이 칸이 버튼이 되어, 누르면 로고를 넣거나 바꾼다.
   const logoTile = (it, ctx) => {
@@ -109,6 +128,7 @@
       const img = new Image();
       img.alt = ''; // 바로 옆에 학교 이름이 글자로 있다
       img.onerror = () => { tile.classList.add('empty'); img.remove(); hint(); };
+      img.onload = () => { if (!hasClearBackground(img)) tile.classList.add('boxed'); };
       img.src = src;
       tile.append(img);
     } else {

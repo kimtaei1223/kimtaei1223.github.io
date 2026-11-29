@@ -14,11 +14,15 @@
     ],
     "bio": "I am a bachelor student at Kyungpook National University, School of Computer Science and Engineering, conducting research at the Vision & Intelligent Systems Lab. My primary interests lie in computer vision and AI, with hands-on experience in autonomous driving systems and deep learning frameworks. I am particularly interested in AI transformation (AX) centered on Physical AI, in fields such as defense, robotics, shipbuilding, and manufacturing.",
     "interests": [
-      "Zero shot learning",
+      "Zero-shot Learning",
       "Physical AI",
-      "Lidar",
-      "Reinforcement learning",
-      "Pose Estimation"
+      "LiDAR",
+      "Reinforcement Learning",
+      "Pose Estimation",
+      "Defense",
+      "Robotics",
+      "Shipbuilding",
+      "Manufacturing"
     ],
     "image": "assets/hero.jpg",
     "imageAlt": "Taei Kim with colleagues during the Indonesia International Internship",
@@ -142,6 +146,7 @@
         },
         {
           "title": "Baseline-Preserving Super-Resolution Feature Fusion for Human Pose Estimation from Multi-Scale Low-Resolution Thermal Images",
+          "link": "assets/papers/aisp2026-baseline-preserving-sr-feature-fusion.pdf",
           "authors": [
             "Taei Kim",
             "Seung-Yong Kim",
@@ -208,8 +213,7 @@
           ],
           "images": [
             {
-              "src": "assets/hero.jpg",
-              "caption": "test1"
+              "src": "assets/hero.jpg"
             },
             {
               "src": "assets/photos/internship-transtrack-telkom-li-01.jpg",
