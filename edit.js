@@ -41,6 +41,7 @@
     timeline: [
       F('date', '기간', 'text', { ph: 'Mar. 2026 – Present' }),
       F('title', '제목'),
+      F('award', '수상 (트로피 표시)', 'text', { ph: 'Excellence Award · 1,000,000 KRW' }),
       F('subtitle', '소속 · 학과'),
       F('role', '역할 · 학위'),
       F('description', '설명', 'textarea'),

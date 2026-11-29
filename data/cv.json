@@ -296,7 +296,7 @@
     },
     {
       "id": "awards",
-      "title": "Scholarships & Awards",
+      "title": "Scholarships",
       "layout": "list",
       "items": [
         {
@@ -335,7 +335,7 @@
           "detail": "1,164,700 KRW — Hanbat National University, Korea"
         }
       ],
-      "nav": "Awards"
+      "nav": "Scholarships"
     },
     {
       "id": "projects",
@@ -345,8 +345,8 @@
         {
           "date": "Sep. 2026 – Oct. 2026",
           "title": "2026 KNU Research Skill-Up",
+          "award": "Award · 250,000 KRW",
           "description": "Kyungpook National University Library, Korea",
-          "note": "Award · 250,000 KRW",
           "images": [
             {
               "src": "assets/photos/projects-2026-knu-research-skill-up-01.jpg",
@@ -409,8 +409,8 @@
         {
           "date": "Sep. 2026",
           "title": "Physical-AI Autonomous Driving Camp",
+          "award": "Excellence Award · 1,000,000 KRW",
           "description": "Kyungpook National University & Chonnam National University Software Education Institute, Korea",
-          "note": "Excellence Award · 1,000,000 KRW",
           "images": [
             {
               "src": "assets/photos/projects-physical-ai-autonomous-driving-camp-01.jpg",
@@ -545,8 +545,8 @@
         {
           "date": "Jul. 2025",
           "title": "Hanbat Mobility Autonomous Camp",
+          "award": "University President's Award · 360,000 KRW",
           "description": "Autonomous driving project camp at Hanbat National University, SW University Project Group. Awarded the University President's Award.",
-          "note": "University President's Award · 360,000 KRW",
           "tags": [
             "Autonomous Driving",
             "Computer Vision"

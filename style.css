@@ -161,6 +161,15 @@ a.contact-row:hover { color: #fff; }
 .row.tl { display: grid; grid-template-columns: minmax(0, 1fr); gap: .25rem 2rem; }
 .t-date { font-family: var(--mono); font-size: .75rem; line-height: 1.3333; color: var(--c-dim); padding-top: .125rem; white-space: nowrap; }
 .t-title { font-size: .875rem; line-height: 1.4286; font-weight: 500; }
+/* 수상 표시: 트로피 아이콘 + 금색 테두리 */
+.t-award {
+  display: inline-flex; align-items: center; gap: .4rem; margin: .4rem 0 .35rem;
+  padding: .2rem .6rem .2rem .5rem; border: 1px solid var(--c-award-line); background: var(--c-award-bg);
+  font-size: .75rem; line-height: 1.3333; font-weight: 500; color: var(--c-award);
+}
+.t-award svg { flex-shrink: 0; stroke-width: 1.75; }
+.sec.light { --c-award: #8a5a00; --c-award-line: rgb(176 120 0 / .45); --c-award-bg: rgb(255 191 0 / .12); }
+.sec.dark { --c-award: #f2c14e; --c-award-line: rgb(242 193 78 / .45); --c-award-bg: rgb(242 193 78 / .1); }
 .t-sub { font-size: .75rem; line-height: 1.3333; color: var(--c-sub); margin-top: .125rem; }
 .t-role { font-size: .75rem; line-height: 1.3333; color: var(--c-role); margin-top: .125rem; }
 .t-sub + .t-role { margin-top: .5rem; }
